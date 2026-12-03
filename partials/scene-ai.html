@@ -1,0 +1,33 @@
+<div class="scene">
+  <svg viewBox="0 0 400 250" aria-hidden="true">
+    <g class="wire">
+      <path class="hot" d="M140 80C230 80 230 125 300 125" />
+      <path class="leak" d="M140 170C230 170 230 125 300 125" />
+      <path class="after-only" d="M140 170H206" />
+    </g>
+    <g class="after-only">
+      <rect class="gate" x="212" y="30" width="8" height="190" rx="4" />
+      <text x="216" y="242">Your AI policy</text>
+      <path class="tick" pathLength="1" d="M186 162l16 16M202 162l-16 16" />
+    </g>
+    <g class="mv">
+      <rect class="chip" x="20" y="65" width="120" height="30" rx="15" />
+      <text x="80" y="85">Draft a reply</text>
+    </g>
+    <g class="mv">
+      <rect class="chip" x="20" y="155" width="120" height="30" rx="15" />
+      <text x="80" y="175">Client records</text>
+    </g>
+    <circle class="core" cx="334" cy="125" r="36" />
+    <text class="core-t" x="334" y="133">AI</text>
+  </svg>
+  <div class="scene-bar">
+    <div
+      class="scene-cap"
+      aria-live="polite"
+      data-before="Before: everything gets pasted in, client data too."
+      data-after="After: useful work gets through. Client records don’t."
+    >After: useful work gets through. Client records don’t.</div>
+    <button type="button" hidden>See before</button>
+  </div>
+</div>

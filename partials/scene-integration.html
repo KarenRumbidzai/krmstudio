@@ -1,0 +1,34 @@
+<div class="scene">
+  <svg viewBox="0 0 400 250" aria-hidden="true">
+    <g class="wire">
+      <path class="draw" pathLength="1" style="--d: 0.5s" d="M130 125C210 125 190 50 270 50" />
+      <path class="draw" pathLength="1" style="--d: 0.7s" d="M130 125C210 125 190 125 270 125" />
+      <path class="draw" pathLength="1" style="--d: 0.9s" d="M130 125C210 125 190 200 270 200" />
+    </g>
+    <g class="mv gold" style="--b: translate(6px,-50px) rotate(-8deg); --d: 0s">
+      <rect class="chip" x="28" y="110" width="104" height="30" rx="15" />
+      <text x="80" y="130">New order</text>
+    </g>
+    <g class="mv" style="--b: translate(-120px,120px) rotate(9deg); --d: 0.1s">
+      <rect class="chip" x="268" y="35" width="104" height="30" rx="15" />
+      <text x="320" y="55">Stock</text>
+    </g>
+    <g class="mv" style="--b: translate(-6px,-60px) rotate(-7deg); --d: 0.2s">
+      <rect class="chip" x="268" y="110" width="104" height="30" rx="15" />
+      <text x="320" y="130">Accounts</text>
+    </g>
+    <g class="mv" style="--b: translate(-10px,-40px) rotate(6deg); --d: 0.3s">
+      <rect class="chip" x="268" y="185" width="104" height="30" rx="15" />
+      <text x="320" y="205">ZIMRA FDMS</text>
+    </g>
+  </svg>
+  <div class="scene-bar">
+    <div
+      class="scene-cap"
+      aria-live="polite"
+      data-before="Before: the same order, typed again and again."
+      data-after="After: enter it once and it goes everywhere."
+    >After: enter it once and it goes everywhere.</div>
+    <button type="button" hidden>See before</button>
+  </div>
+</div>
